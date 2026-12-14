@@ -1,0 +1,89 @@
+html {
+    scrollbar-gutter: stable;
+}
+body {
+    background-color: var(--rmp-bg);
+    color: var(--rmp-text);
+    margin: 0;
+    overflow-x: hidden;
+}
+a {
+    color: var(--rmp-primary);
+    text-decoration: none;
+}
+a:hover {
+    color: var(--rmp-primary-hover);
+}
+:focus-visible {
+    outline: 2px solid var(--rmp-primary-hover);
+    outline-offset: 2px;
+}
+.bg-cream {
+    background-color: var(--rmp-bg);
+}
+.text-forest {
+    color: var(--rmp-primary);
+}
+.rmp-card {
+    background-color: var(--rmp-surface);
+    border: 1px solid var(--rmp-border);
+    border-radius: var(--rmp-radius-card);
+    box-shadow: var(--rmp-shadow);
+}
+.btn {
+    border-radius: var(--rmp-radius-ctrl);
+    font-weight: 600;
+    min-height: 40px;
+    transition: background-color var(--rmp-transition), border-color var(--rmp-transition);
+}
+.btn-forest {
+    background-color: var(--rmp-primary);
+    border-color: var(--rmp-primary);
+    color: #FFFFFF;
+}
+.btn-forest:hover,
+.btn-forest:focus {
+    background-color: var(--rmp-primary-hover);
+    border-color: var(--rmp-primary-hover);
+    color: #FFFFFF;
+}
+.btn-outline-forest {
+    background-color: var(--rmp-surface);
+    border: 1px solid var(--rmp-border);
+    color: var(--rmp-text);
+}
+.btn-outline-forest:hover {
+    border-color: var(--rmp-primary);
+    color: var(--rmp-primary);
+}
+.btn-soft-danger {
+    background-color: var(--rmp-danger-bg);
+    border: 1px solid #FECACA;
+    color: var(--rmp-danger);
+}
+.btn-soft-danger:hover {
+    background-color: #FECACA;
+    color: #991B1B;
+}
+.form-control,
+.form-select {
+    border-color: var(--rmp-border);
+    border-radius: var(--rmp-radius-ctrl);
+    min-height: 42px;
+}
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--rmp-primary-hover);
+    box-shadow: 0 0 0 0.2rem rgba(36, 99, 77, 0.18);
+}
+.error-card {
+    max-width: 460px;
+    width: 100%;
+    border-radius: var(--rmp-radius-card);
+}
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+        animation: none !important;
+    }
+}

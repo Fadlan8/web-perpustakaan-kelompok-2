@@ -1,0 +1,71 @@
+@font-face {
+    font-family: 'Lora';
+    src: url('/assets/fonts/lora/lora-400.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: block;
+}
+@font-face {
+    font-family: 'Lora';
+    src: url('/assets/fonts/lora/lora-600.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+    font-display: block;
+}
+@font-face {
+    font-family: 'Lora';
+    src: url('/assets/fonts/lora/lora-700.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: block;
+}
+@font-face {
+    font-family: 'Plus Jakarta Sans';
+    src: url('/assets/fonts/plus-jakarta-sans/pjs-400.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: block;
+}
+@font-face {
+    font-family: 'Plus Jakarta Sans';
+    src: url('/assets/fonts/plus-jakarta-sans/pjs-500.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+    font-display: block;
+}
+@font-face {
+    font-family: 'Plus Jakarta Sans';
+    src: url('/assets/fonts/plus-jakarta-sans/pjs-600.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+    font-display: block;
+}
+@font-face {
+    font-family: 'Plus Jakarta Sans';
+    src: url('/assets/fonts/plus-jakarta-sans/pjs-700.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: block;
+}
+body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+}
+.font-serif,
+h1,
+h2,
+.page-title {
+    font-family: 'Lora', Georgia, serif;
+}
+.page-title {
+    font-size: 1.85rem;
+    font-weight: 700;
+    color: var(--rmp-primary);
+    letter-spacing: -0.01em;
+}
+.section-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--rmp-text);
+}

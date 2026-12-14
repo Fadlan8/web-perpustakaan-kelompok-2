@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 360" width="240" height="360">
+  <rect width="240" height="360" rx="8" fill="#103C30"/>
+  <rect x="18" y="18" width="204" height="324" rx="4" fill="none" stroke="#DFE5DF" stroke-opacity="0.35" stroke-width="2"/>
+  <rect x="34" y="44" width="172" height="4" rx="2" fill="#F4F2EC" fill-opacity="0.4"/>
+  <text x="120" y="168" text-anchor="middle" fill="#F4F2EC" font-family="Georgia, serif" font-size="22" font-weight="700">RUANGMP</text>
+  <text x="120" y="196" text-anchor="middle" fill="#DFE5DF" font-family="sans-serif" font-size="12">Perpustakaan Kampus</text>
+  <rect x="70" y="220" width="100" height="2" rx="1" fill="#F4F2EC" fill-opacity="0.35"/>
+</svg>

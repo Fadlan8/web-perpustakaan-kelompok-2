@@ -1,0 +1,46 @@
+.auth-card {
+    max-width: 480px;
+    width: 100%;
+}
+.auth-switch {
+    background-color: var(--rmp-bg);
+    border-radius: 999px;
+    padding: 4px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px;
+}
+.auth-switch-link {
+    text-align: center;
+    padding: 0.55rem 1rem;
+    border-radius: 999px;
+    font-weight: 600;
+    color: var(--rmp-muted);
+}
+.auth-switch-link.active {
+    background-color: var(--rmp-primary);
+    color: #FFFFFF;
+}
+.chart-container {
+    position: relative;
+    height: 260px;
+    width: 100%;
+}
+.book-detail-cover {
+    max-width: 240px;
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 1px solid var(--rmp-border);
+}
+.cover-preview {
+    width: 120px;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid var(--rmp-border);
+}
+.notif-unread {
+    background-color: #F0F7F4;
+}

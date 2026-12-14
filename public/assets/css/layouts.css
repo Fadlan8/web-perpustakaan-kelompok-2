@@ -1,0 +1,93 @@
+.admin-shell {
+    display: flex;
+    min-height: 100vh;
+}
+.admin-sidebar {
+    width: 248px;
+    min-width: 248px;
+    background-color: var(--rmp-primary);
+    color: #FFFFFF;
+    flex-shrink: 0;
+    contain: layout style;
+}
+.admin-sidebar .nav-link {
+    color: rgba(255, 255, 255, 0.88);
+    border-radius: 999px;
+    padding: 0.6rem 1rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    min-height: 44px;
+}
+.admin-sidebar .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+    color: #FFFFFF;
+}
+.admin-sidebar .nav-link.active {
+    background-color: #FFFFFF;
+    color: var(--rmp-primary);
+    font-weight: 700;
+}
+.sidebar-section-label {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: rgba(255, 255, 255, 0.62);
+    padding: 0.75rem 1rem 0.25rem;
+}
+.admin-content {
+    flex: 1 1 auto;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+.app-topbar {
+    min-height: 64px;
+    background-color: var(--rmp-bg);
+    border-bottom: 1px solid var(--rmp-border);
+}
+.student-topbar {
+    background-color: var(--rmp-surface);
+    border-bottom: 1px solid var(--rmp-border);
+}
+.student-topbar .nav-link {
+    color: var(--rmp-muted);
+    font-weight: 600;
+    border-radius: var(--rmp-radius-ctrl);
+    padding: 0.5rem 0.85rem;
+}
+.student-topbar .nav-link.active {
+    background-color: var(--rmp-surface-muted);
+    color: var(--rmp-primary);
+}
+.student-bottom-nav {
+    background-color: var(--rmp-surface);
+    border-top: 1px solid var(--rmp-border);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+    z-index: 1030;
+}
+.student-bottom-nav .nav-link {
+    color: var(--rmp-muted);
+    font-size: 0.72rem;
+    padding: 0.45rem 0.25rem;
+    min-height: 52px;
+}
+.student-bottom-nav .nav-link.active {
+    color: var(--rmp-primary);
+    font-weight: 700;
+}
+.student-main {
+    padding-bottom: 84px;
+}
+@media (min-width: 992px) {
+    .admin-sidebar {
+        position: sticky;
+        top: 0;
+        height: 100vh;
+        overflow-y: auto;
+    }
+    .student-main {
+        padding-bottom: 2rem;
+    }
+}

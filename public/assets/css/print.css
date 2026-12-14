@@ -1,0 +1,16 @@
+@media print {
+    .no-print,
+    .admin-sidebar,
+    .app-topbar,
+    .student-topbar,
+    .student-bottom-nav {
+        display: none !important;
+    }
+    body {
+        background-color: #FFFFFF !important;
+    }
+    .rmp-card {
+        box-shadow: none !important;
+        border-color: #CCCCCC !important;
+    }
+}

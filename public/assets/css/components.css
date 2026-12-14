@@ -1,0 +1,135 @@
+.kpi-card {
+    background-color: var(--rmp-surface);
+    border: 1px solid var(--rmp-border);
+    border-radius: var(--rmp-radius-card);
+    padding: 1.25rem;
+    box-shadow: var(--rmp-shadow);
+    height: 100%;
+}
+.kpi-value {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--rmp-primary);
+    line-height: 1.2;
+}
+.kpi-label {
+    font-size: 0.85rem;
+    color: var(--rmp-muted);
+    font-weight: 500;
+}
+.rmp-table thead th {
+    background-color: var(--rmp-surface-muted);
+    color: var(--rmp-text);
+    font-size: 0.82rem;
+    font-weight: 600;
+    border-bottom: 1px solid var(--rmp-border);
+    white-space: nowrap;
+}
+.rmp-table td {
+    font-size: 0.9rem;
+    vertical-align: middle;
+    border-color: var(--rmp-border);
+}
+.badge-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    padding: 0.32rem 0.68rem;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 600;
+}
+.badge-status-success { background-color: var(--rmp-success-bg); color: #14532D; }
+.badge-status-info { background-color: var(--rmp-info-bg); color: #1E3A8A; }
+.badge-status-warning { background-color: var(--rmp-warning-bg); color: #78350F; }
+.badge-status-danger { background-color: var(--rmp-danger-bg); color: #7F1D1D; }
+.badge-status-muted { background-color: #E5E7EB; color: #374151; }
+.filter-pill {
+    border-radius: 999px;
+    border: 1px solid var(--rmp-border);
+    background-color: var(--rmp-surface);
+    color: var(--rmp-text);
+    padding: 0.42rem 0.95rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+.filter-pill.active {
+    background-color: var(--rmp-primary);
+    border-color: var(--rmp-primary);
+    color: #FFFFFF;
+}
+.book-thumb {
+    width: 48px;
+    height: 68px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid var(--rmp-border);
+}
+.book-card-cover {
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid var(--rmp-border);
+}
+[data-lucide],
+.icon-sm {
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    vertical-align: -0.18em;
+}
+.empty-state-icon [data-lucide],
+.empty-state-icon svg {
+    width: 32px;
+    height: 32px;
+}
+
+/* Flash Message - Bottom Right Toast */
+.flash-container {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 1080;
+
+    width: min(420px, calc(100vw - 32px));
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    pointer-events: none;
+}
+
+.flash-container .alert {
+    pointer-events: auto;
+    margin-bottom: 0;
+    border-radius: 12px;
+    padding: 16px 45px 16px 18px;
+    font-size: 14px;
+    font-weight: 500;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    animation: flashSlideIn 0.35s ease;
+}
+
+@keyframes flashSlideIn {
+    from {
+        opacity: 0;
+        transform: translateX(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Tampilan HP */
+@media (max-width: 576px) {
+    .flash-container {
+        right: 12px;
+        bottom: 16px;
+        width: calc(100vw - 24px);
+    }
+}

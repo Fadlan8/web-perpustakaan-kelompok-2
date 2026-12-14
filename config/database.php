@@ -1,0 +1,13 @@
+<?php
+
+declare(strict_types=1);
+
+return static function (array $env): array {
+    return [
+        'host' => $env['DB_HOST'] ?? '127.0.0.1',
+        'port' => (int) ($env['DB_PORT'] ?? 3306),
+        'database' => $env['DB_DATABASE'] ?? 'ruangmp',
+        'username' => $env['DB_USERNAME'] ?? 'root',
+        'password' => $env['DB_PASSWORD'] ?? '',
+    ];
+};
